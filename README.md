@@ -1,23 +1,24 @@
 <div align="center">
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1100&color=45D9FF&center=true&vCenter=true&width=700&height=60&lines=Kaio+Zunarelli+Tramario;Seguran%C3%A7a+Cibern%C3%A9tica+%F0%9F%9B%A1%EF%B8%8F;AI+Champion+%C2%B7+Beumer+Group;Automa%C3%A7%C3%A3o+com+IA+e+foco+em+seguran%C3%A7a)
+<img src="./assets/banner.svg" alt="Kaio Zunarelli Tramario" width="100%" />
 
 <br>
 
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=45D9FF&center=true&vCenter=true&width=700&height=50&lines=AI+Champion+%C2%B7+Beumer+Group;Estudante+de+Seguran%C3%A7a+Cibern%C3%A9tica+%F0%9F%9B%A1%EF%B8%8F)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-064A91?style=for-the-badge&logo=linkedin&logoColor=8DEBFF)](https://www.linkedin.com/in/kaio-zunarelli-tramario)
-[![Email](https://img.shields.io/badge/Email-064A91?style=for-the-badge&logo=gmail&logoColor=8DEBFF)](mailto:kaiozunarelli07@gmail.com)
+[![Email](https://img.shields.io/badge/E--mail-064A91?style=for-the-badge&logo=gmail&logoColor=8DEBFF)](mailto:kaiozunarelli07@gmail.com)
 [![ISCA](https://img.shields.io/badge/ISCA-Testar_agora-45D9FF?style=for-the-badge&logoColor=031B43)](https://kaio-zunarelli-tramario.github.io/DETECTOR-DE-PHISHING/)
-![Visitas](https://komarev.com/ghpvc/?username=Kaio-Zunarelli-Tramario&style=for-the-badge&color=087FF5&label=VISITAS)
 
 </div>
 
----
+<br>
 
-## 👤 Sobre mim
+![Sobre](https://img.shields.io/badge/SOBRE%20MIM-031B43?style=for-the-badge&labelColor=45D9FF&color=064A91)
 
 Estudo **Segurança Cibernética** no Senac e trabalho como **AI Champion** na Beumer Group, onde levo IA para a rotina com cuidado com a segurança da informação. Crio ferramentas que protegem pessoas, como o **ISCA**, um detector de phishing que roda 100% no navegador.
 
-## 💼 Experiência
+![Experiencia](https://img.shields.io/badge/EXPERI%C3%8ANCIA-031B43?style=for-the-badge&labelColor=45D9FF&color=064A91)
 
 **Jovem Aprendiz & AI Champion · Beumer Group** · set/2025 – presente
 
@@ -25,11 +26,11 @@ Estudo **Segurança Cibernética** no Senac e trabalho como **AI Champion** na B
 - 📡 Monitoramento de tráfego com Wireshark e análise de logs em servidores
 - 🎫 Tratamento de incidentes com ServiceNow e suporte a sistemas críticos (CLP)
 
-## 🎓 Formação
+![Formacao](https://img.shields.io/badge/FORMA%C3%87%C3%83O-031B43?style=for-the-badge&labelColor=45D9FF&color=064A91)
 
-- 🛡️ **Segurança Cibernética** · Centro Universitário Senac (2026 – 2028)
+🛡️ **Segurança Cibernética** · Centro Universitário Senac (2026 – 2028)
 
-## 🔐 Projetos
+![Projetos](https://img.shields.io/badge/PROJETOS-031B43?style=for-the-badge&labelColor=45D9FF&color=064A91)
 
 ### 🎣 ISCA · Detector de Phishing
 
@@ -54,7 +55,7 @@ Estudo **Segurança Cibernética** no Senac e trabalho como **AI Champion** na B
 | [Brute Force com Medusa](https://github.com/Kaio-Zunarelli-Tramario/DIO-DESAFIO-BRUTE-FORCE-MEDUSA) | Ataques de força bruta em FTP, DVWA e SMB em laboratório, com wordlists, scripts e medidas de mitigação | ![Kali](https://img.shields.io/badge/-Kali_Linux-064A91?logo=kalilinux&logoColor=8DEBFF) |
 | [Conciliador de Planilhas](https://github.com/Kaio-Zunarelli-Tramario/Conciliador-de-Planilhas-Excel) | Concilia notas fiscais entre planilhas do SAP e do fornecedor, aponta divergências e exporta relatório em Excel | ![Excel](https://img.shields.io/badge/-Excel-064A91?logo=microsoftexcel&logoColor=8DEBFF) |
 
-## 🛠️ Tecnologias
+![Tecnologias](https://img.shields.io/badge/TECNOLOGIAS-031B43?style=for-the-badge&labelColor=45D9FF&color=064A91)
 
 <p align="center">
   <img src="https://img.shields.io/badge/-Python-064A91?style=for-the-badge&logo=python&logoColor=8DEBFF" />
@@ -67,27 +68,17 @@ Estudo **Segurança Cibernética** no Senac e trabalho como **AI Champion** na B
   <img src="https://img.shields.io/badge/-Fortinet-064A91?style=for-the-badge&logo=fortinet&logoColor=8DEBFF" />
 </p>
 
-## 📊 Estatísticas do GitHub
+![Estatisticas](https://img.shields.io/badge/ESTAT%C3%8DSTICAS-031B43?style=for-the-badge&labelColor=45D9FF&color=064A91)
 
 <p align="center">
   <img height="180" alt="Estatísticas" src="https://github-readme-stats.vercel.app/api?username=Kaio-Zunarelli-Tramario&show_icons=true&hide_border=true&include_all_commits=true&bg_color=031B43&title_color=45D9FF&icon_color=087FF5&text_color=F4FAFF&ring_color=45D9FF" />
   <img height="180" alt="Linguagens" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaio-Zunarelli-Tramario&layout=donut&hide_border=true&bg_color=031B43&title_color=45D9FF&text_color=F4FAFF" />
 </p>
 
-<p align="center">
-  <img alt="Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=Kaio-Zunarelli-Tramario&hide_border=true&background=031B43&stroke=45D9FF&ring=087FF5&fire=45D9FF&currStreakLabel=45D9FF&sideLabels=8DEBFF&currStreakNum=F4FAFF&sideNums=F4FAFF&dates=8B9CB9" />
-</p>
-
-<p align="center">
-  <img alt="Atividade" src="https://github-readme-activity-graph.vercel.app/graph?username=Kaio-Zunarelli-Tramario&bg_color=031B43&color=8DEBFF&line=45D9FF&point=087FF5&area=true&area_color=064A91&hide_border=true" />
-</p>
-
----
+<br>
 
 <div align="center">
 
-⭐ Obrigado por passar pelo meu perfil! ⭐
-
-<sub>README montado com a ajuda do Claude (Anthropic).</sub>
+<sub>⭐ Obrigado por passar pelo meu perfil · README montado com a ajuda do Claude (Anthropic) ⭐</sub>
 
 </div>

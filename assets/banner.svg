@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Kaio Zunarelli Tramario">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#031B43"/>
+      <stop offset="1" stop-color="#064A91"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#45D9FF"/>
+      <stop offset="1" stop-color="#087FF5"/>
+    </linearGradient>
+    <radialGradient id="light" cx="0.8" cy="0.25" r="0.6">
+      <stop offset="0" stop-color="#45D9FF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#45D9FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#sea)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#light)"/>
+
+  <!-- ondas -->
+  <path d="M0 230 C 150 200, 300 260, 450 230 S 750 200, 900 230 S 1100 260, 1200 230 L1200 300 L0 300 Z" fill="#087FF5" fill-opacity="0.18"/>
+  <path d="M0 260 C 180 235, 320 285, 500 258 S 820 232, 980 262 S 1120 280, 1200 258 L1200 300 L0 300 Z" fill="#45D9FF" fill-opacity="0.12"/>
+
+  <!-- bolhas -->
+  <circle cx="620" cy="70" r="6" fill="#8DEBFF" fill-opacity="0.5"/>
+  <circle cx="650" cy="110" r="3.5" fill="#8DEBFF" fill-opacity="0.4"/>
+  <circle cx="600" cy="140" r="4.5" fill="#8DEBFF" fill-opacity="0.35"/>
+
+  <!-- textos -->
+  <text x="70" y="128" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="72" font-weight="800" fill="#F4FAFF" letter-spacing="1">KAIO ZUNARELLI</text>
+  <text x="72" y="182" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="40" font-weight="400" fill="#8DEBFF" letter-spacing="10">TRAMARIO</text>
+  <rect x="72" y="208" width="86" height="4" rx="2" fill="#45D9FF"/>
+  <text x="72" y="248" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="24" fill="#45D9FF">Segurança cibernética · IA · Automação</text>
+
+  <!-- emblema: escudo com anzol -->
+  <g transform="translate(1000 150)">
+    <circle r="92" fill="none" stroke="url(#glow)" stroke-width="3" stroke-opacity="0.6"/>
+    <circle r="78" fill="#064A91" fill-opacity="0.45"/>
+    <path d="M0 -58 L50 -40 L50 2 C50 34 0 58 0 58 C0 58 -50 34 -50 2 L-50 -40 Z" fill="none" stroke="#45D9FF" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-6 -12 C-6 -22 8 -22 8 -12 L8 14 C8 26 -12 26 -12 14" fill="none" stroke="#8DEBFF" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="-6" cy="-12" r="3" fill="#45D9FF"/>
+  </g>
+</svg>
