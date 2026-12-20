@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90">
+  <defs>
+    <filter id="glow" x="-20%" y="-100%" width="140%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E11D2A" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#E11D2A" stop-opacity="1"/>
+      <stop offset="0.75" stop-color="#E11D2A" stop-opacity="1"/>
+      <stop offset="1" stop-color="#E11D2A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- linha base -->
+  <line x1="0" y1="45" x2="1200" y2="45" stroke="url(#fade)" stroke-width="2" opacity="0.5"/>
+
+  <!-- batimento que se desenha em loop -->
+  <path id="pulse" fill="none" stroke="#E11D2A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"
+        d="M0 45 L430 45 L455 45 L470 22 L486 68 L500 35 L512 45 L640 45 L660 45 L672 20 L688 70 L702 30 L716 45 L1200 45"
+        stroke-dasharray="1400" stroke-dashoffset="1400">
+    <animate attributeName="stroke-dashoffset" from="1400" to="0" dur="2.4s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- nó que pulsa no meio -->
+  <circle cx="600" cy="45" r="5" fill="#E11D2A">
+    <animate attributeName="r" values="4;8;4" dur="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

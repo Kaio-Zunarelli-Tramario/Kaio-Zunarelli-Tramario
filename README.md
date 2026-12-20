@@ -1,6 +1,6 @@
 <img src="./assets/banner.png" alt="Kaio Zunarelli Tramario" width="100%" />
 
-`> AI Champion · Beumer Group`
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=E11D2A&center=false&vCenter=true&width=520&height=40&lines=%3E+AI+Champion+%C2%B7+Beumer+Group;%3E+Seguran%C3%A7a+Cibern%C3%A9tica;%3E+IA+%C2%B7+Automa%C3%A7%C3%A3o+%C2%B7+Phishing" alt="AI Champion · Beumer Group" />
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-141D21?style=for-the-badge&logo=linkedin&logoColor=E11D2A)](https://www.linkedin.com/in/kaio-zunarelli-tramario)
 [![Email](https://img.shields.io/badge/E--MAIL-141D21?style=for-the-badge&logo=gmail&logoColor=E11D2A)](mailto:kaiozunarelli07@gmail.com)
@@ -47,7 +47,7 @@ Estudo **Segurança Cibernética** no Senac e trabalho como **AI Champion** na B
 | [Brute Force com Medusa](https://github.com/Kaio-Zunarelli-Tramario/DIO-DESAFIO-BRUTE-FORCE-MEDUSA) | Ataques de força bruta em FTP, DVWA e SMB em laboratório, com wordlists, scripts e medidas de mitigação | ![Kali](https://img.shields.io/badge/-Kali_Linux-141D21?logo=kalilinux&logoColor=E11D2A) |
 | [Conciliador de Planilhas](https://github.com/Kaio-Zunarelli-Tramario/Conciliador-de-Planilhas-Excel) | Concilia notas fiscais entre planilhas do SAP e do fornecedor, aponta divergências e exporta relatório em Excel | ![Excel](https://img.shields.io/badge/-Excel-141D21?logo=microsoftexcel&logoColor=E11D2A) |
 
-<img src="./assets/divider.png" alt="" width="520" />
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 <img src="./assets/hdr-tecnologias.png" alt="Tecnologias" width="100%" />
 
@@ -69,7 +69,7 @@ Estudo **Segurança Cibernética** no Senac e trabalho como **AI Champion** na B
   <img height="180" alt="Linguagens" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaio-Zunarelli-Tramario&layout=donut&hide_border=false&bg_color=0A0C0F&title_color=E11D2A&text_color=F2F4F8&border_color=E11D2A" />
 </p>
 
-<img src="./assets/divider.png" alt="" width="520" />
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 `> connection closed · Kaio Zunarelli Tramario`
 
